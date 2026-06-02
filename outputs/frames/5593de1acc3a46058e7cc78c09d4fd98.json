@@ -1,0 +1,67 @@
+{
+  "token": "2e1dabed62de05c54652f3d4b22259bc",
+  "sample_token": "5593de1acc3a46058e7cc78c09d4fd98",
+  "timestamp": 1757390131192263,
+  "ego_status": {
+    "position": "120.616590,31.426734",
+    "speed": "1.5"
+  },
+  "navi_command": "turn left",
+  "qa_pairs": [
+    {
+      "qa_index": 1,
+      "question": "<FRONT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n Do you see any vulnerable road users within 20 meters ahead of you, such as cyclists, motorcyclists, or pedestrians?",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390131192263.jpg",
+        "<FRONT LEFT VIEW>": "samples/left_forward_pinhole/1757390131204965.jpg"
+      },
+      "answer": "No, I don't see any vulnerable road users ahead of me, such as bicycles, motorcycles, or pedestrians.",
+      "dynamic_objects": []
+    },
+    {
+      "qa_index": 2,
+      "question": "<FRONT VIEW>:\n<image>\n You are driving, I will now provide you with the location and velocity information of dynamic objects in the front view image. Please predict their future driving behaviors, which can be divided into SPEED decisions and PATH decisions. SPEED includes KEEP, ACCELERATE, DECELERATE, and STOP, while PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, and LEFT_TURN. I will now provide you with the position and velocity information of the dynamic objects: No dynamic objects are detected. Please predict the future driving behaviors of these objects based on the front view image. For example, a correct answer format is like '<DYNAMIC OBJECTS>Object 1: KEEP, STRAIGHT Object 2: STOP, STRAIGHT </DYNAMIC OBJECTS>'.",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390131192263.jpg"
+      },
+      "answer": "<DYNAMIC OBJECTS>No dynamic objects are detected.</DYNAMIC OBJECTS>",
+      "dynamic_objects": []
+    },
+    {
+      "qa_index": 3,
+      "question": "<FRONT VIEW>:\n<image>\n You are driving, your current speed is 1.5 m/s, and the navigation command is 'turn left', your driving decision for the next three seconds is to maintain the current speed and turn left. Based on the provided image of the driving environment, explain the most likely reason for this decision in one or two concise sentence.",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390131192263.jpg"
+      },
+      "answer": "The decision to maintain the current speed and turn left is likely due to the clear and open road ahead, with no immediate obstacles or traffic, allowing for a safe and smooth turn."
+    },
+    {
+      "qa_index": 4,
+      "question": "Given the provided forward-facing image <FRONT VIEW>:\n<image>\n from a car's perspective, identify if there is a traffic light that affects the car's behavior. Respond with 'Red', 'Green', 'Yellow', or 'None'.",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390131192263.jpg"
+      },
+      "answer": "None"
+    },
+    {
+      "qa_index": 5,
+      "question": "<FRONT VIEW>:\n<image>\n Suppose you are driving, and I'm providing you with the image captured by the car's front camera, generate a description of the driving scene which includes the key factors for driving planning, including the positions and movements of vehicles and pedestrians; prevailing weather conditions; time of day, distinguishing between daylight and nighttime; road conditions, indicating smooth surfaces or the presence of obstacles; and the status of traffic lights which influence your decision making, specifying whether they are red or green. The description should be concise, providing an accurate understanding of the driving environment to facilitate informed decision-making.",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390131192263.jpg"
+      },
+      "answer": "**Driving Scene Description:**\n\n- **Weather Conditions:** Clear skies with ample daylight, suggesting a sunny day.\n- **Time of Day:** Daytime, as indicated by the bright sunlight and shadows.\n- **Road Conditions:** The road appears to be a paved, smooth surface with a pedestrian walkway. There are traffic cones placed along the path, indicating a possible construction or maintenance area.\n- **Vehicles:** Several cars are parked along the side of the road, and a few are visible in the distance. A white van is parked near the pedestrian walkway.\n- **Pedestrians:** A few pedestrians are visible, including a person walking away from the camera and others near the parked cars.\n- **Traffic Lights:** Not visible in the image, so their status cannot be determined.\n\n**Driving Planning Considerations:**\n\n- **Obstacles:** Be cautious of the traffic cones and any potential construction zones.\n- **Pedestrians:** Watch for pedestrians, especially near the parked cars and the pedestrian walkway.\n- **Traffic:** Be aware of the parked cars and any potential movement from the pedestrians.\n- **Weather:** The clear weather suggests good visibility, but be prepared for any sudden changes.\n\nThis description should help in making informed decisions while driving through this area."
+    },
+    {
+      "qa_index": 6,
+      "question": "<FRONT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n Your current speed is 1.5 m/s, the navigation command is 'turn left', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE</SPEED PATH PLAN>'.",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390131192263.jpg",
+        "<FRONT LEFT VIEW>": "samples/left_forward_pinhole/1757390131204965.jpg",
+        "<BACK RIGHT VIEW>": "samples/right_backward_pinhole/1757390131207280.jpg",
+        "<BACK VIEW>": "samples/rear_pinhole/1757390131206175.jpg"
+      },
+      "answer": "<SPEED PATH PLAN>KEEP, LEFT_TURN</SPEED PATH PLAN>",
+      "dynamic_objects": []
+    }
+  ]
+}

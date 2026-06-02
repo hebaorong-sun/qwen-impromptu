@@ -1,0 +1,144 @@
+{
+  "token": "611deeca589251c0d8046f12c2dc593b",
+  "sample_token": "96e4c12f9b124bbc34203ba10424c434",
+  "timestamp": 1757390140692228,
+  "ego_status": {
+    "position": "120.616716,31.426724",
+    "speed": "1.5"
+  },
+  "navi_command": "go straight",
+  "qa_pairs": [
+    {
+      "qa_index": 1,
+      "question": "<FRONT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n Do you see any vulnerable road users within 20 meters ahead of you, such as cyclists, motorcyclists, or pedestrians?",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390140692228.jpg",
+        "<FRONT LEFT VIEW>": "samples/left_forward_pinhole/1757390140704964.jpg",
+        "<FRONT RIGHT VIEW>": "samples/right_forward_pinhole/1757390140664991.jpg"
+      },
+      "answer": "Yes, I see Object 21 (pedestrian) 9 meters away moving at 0.0 m/s.",
+      "dynamic_objects": [
+        {
+          "id": 21,
+          "type": "pedestrian",
+          "position": "120.616625,31.426716",
+          "speed": "0.0"
+        }
+      ]
+    },
+    {
+      "qa_index": 2,
+      "question": "<FRONT VIEW>:\n<image>\n You are driving, I will now provide you with the location and velocity information of dynamic objects in the front view image. Please predict their future driving behaviors, which can be divided into SPEED decisions and PATH decisions. SPEED includes KEEP, ACCELERATE, DECELERATE, and STOP, while PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, and LEFT_TURN. I will now provide you with the position and velocity information of the dynamic objects: Object 1: car, 8 meters ahead, 8 meters to the right, speed of 0.0 m/s. Object 2: truck, 20 meters ahead, 16 meters to the left, speed of 0.0 m/s. Object 3: pedestrian, 3 meters ahead, 8 meters to the right, speed of 0.0 m/s. Object 4: car, 22 meters ahead, 8 meters to the left, speed of 0.0 m/s. Object 5: truck, 18 meters ahead, 17 meters to the left, speed of 0.0 m/s. Object 6: truck, 12 meters ahead, 19 meters to the left, speed of 0.0 m/s. Object 7: truck, 9 meters ahead, 27 meters to the left, speed of 0.6 m/s. Object 8: car, 9 meters ahead, 8 meters to the left, speed of 0.0 m/s. Object 9: car, 12 meters ahead, 6 meters to the left, speed of 0.2 m/s. Object 10: truck, 5 meters ahead, 12 meters to the left, speed of 0.0 m/s. Object 11: truck, 4 meters ahead, 23 meters to the left, speed of 0.1 m/s. Please predict the future driving behaviors of these objects based on the front view image. For example, a correct answer format is like '<DYNAMIC OBJECTS>Object 1: KEEP, STRAIGHT Object 2: STOP, STRAIGHT </DYNAMIC OBJECTS>'.",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390140692228.jpg"
+      },
+      "answer": "<DYNAMIC OBJECTS>Object 1: STOP, STRAIGHT Object 2: STOP, STRAIGHT Object 3: STOP, STRAIGHT Object 4: STOP, STRAIGHT Object 5: STOP, STRAIGHT Object 6: STOP, STRAIGHT Object 7: DECELERATE, STRAIGHT Object 8: STOP, STRAIGHT Object 9: STOP, STRAIGHT Object 10: STOP, STRAIGHT Object 11: STOP, STRAIGHT</DYNAMIC OBJECTS>",
+      "dynamic_objects": [
+        {
+          "id": 3,
+          "type": "car",
+          "position": "120.616616,31.426673",
+          "speed": "0.0"
+        },
+        {
+          "id": 4,
+          "type": "truck",
+          "position": "120.616832,31.426512",
+          "speed": "0.0"
+        },
+        {
+          "id": 21,
+          "type": "pedestrian",
+          "position": "120.616625,31.426716",
+          "speed": "0.0"
+        },
+        {
+          "id": 54,
+          "type": "car",
+          "position": "120.616740,31.426510",
+          "speed": "0.0"
+        },
+        {
+          "id": 62,
+          "type": "truck",
+          "position": "120.616844,31.426532",
+          "speed": "0.0"
+        },
+        {
+          "id": 72,
+          "type": "truck",
+          "position": "120.616881,31.426574",
+          "speed": "0.0"
+        },
+        {
+          "id": 73,
+          "type": "truck",
+          "position": "120.616964,31.426583",
+          "speed": "0.6"
+        },
+        {
+          "id": 75,
+          "type": "car",
+          "position": "120.616777,31.426630",
+          "speed": "0.0"
+        },
+        {
+          "id": 82,
+          "type": "car",
+          "position": "120.616743,31.426609",
+          "speed": "0.2"
+        },
+        {
+          "id": 83,
+          "type": "truck",
+          "position": "120.616827,31.426656",
+          "speed": "0.0"
+        },
+        {
+          "id": 86,
+          "type": "truck",
+          "position": "120.616946,31.426642",
+          "speed": "0.1"
+        }
+      ]
+    },
+    {
+      "qa_index": 3,
+      "question": "<FRONT VIEW>:\n<image>\n You are driving, your current speed is 1.5 m/s, and the navigation command is 'go straight', your driving decision for the next three seconds is to maintain the current speed and go straight. Based on the provided image of the driving environment, explain the most likely reason for this decision in one or two concise sentence.",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390140692228.jpg"
+      },
+      "answer": "The decision to maintain the current speed and go straight is likely due to the clear and open road ahead, with no immediate obstacles or traffic, allowing for a safe and steady progression."
+    },
+    {
+      "qa_index": 4,
+      "question": "Given the provided forward-facing image <FRONT VIEW>:\n<image>\n from a car's perspective, identify if there is a traffic light that affects the car's behavior. Respond with 'Red', 'Green', 'Yellow', or 'None'.",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390140692228.jpg"
+      },
+      "answer": "None"
+    },
+    {
+      "qa_index": 5,
+      "question": "<FRONT VIEW>:\n<image>\n Suppose you are driving, and I'm providing you with the image captured by the car's front camera, generate a description of the driving scene which includes the key factors for driving planning, including the positions and movements of vehicles and pedestrians; prevailing weather conditions; time of day, distinguishing between daylight and nighttime; road conditions, indicating smooth surfaces or the presence of obstacles; and the status of traffic lights which influence your decision making, specifying whether they are red or green. The description should be concise, providing an accurate understanding of the driving environment to facilitate informed decision-making.",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390140692228.jpg"
+      },
+      "answer": "**Driving Scene Description:**\n\n- **Vehicles:** \n  - A white SUV is parked on the left side of the image.\n  - A silver sedan is parked in the center.\n  - A black van is parked on the right side.\n  - A white van is parked further to the right.\n\n- **Pedestrians:** \n  - A person is walking on the sidewalk in the center of the image, heading towards the building.\n\n- **Weather Conditions:** \n  - The sky appears overcast, suggesting cloudy weather.\n\n- **Time of Day:** \n  - The lighting suggests it is daytime, but the overcast sky makes it difficult to determine the exact time.\n\n- **Road Conditions:** \n  - The road surface appears to be smooth and well-maintained.\n  - There are no visible obstacles on the road.\n\n- **Traffic Lights:** \n  - There are no traffic lights visible in the image.\n\n**Driving Planning Considerations:**\n\n- **Positioning:** \n  - The white SUV and silver sedan are parked on the left, and the black van and white van are on the right. The silver sedan is in the center, which could be a potential blind spot.\n  - The pedestrian is walking on the sidewalk, which is clear"
+    },
+    {
+      "qa_index": 6,
+      "question": "<FRONT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n Your current speed is 1.5 m/s, the navigation command is 'go straight', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE</SPEED PATH PLAN>'.",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390140692228.jpg",
+        "<FRONT LEFT VIEW>": "samples/left_forward_pinhole/1757390140704964.jpg",
+        "<FRONT RIGHT VIEW>": "samples/right_forward_pinhole/1757390140664991.jpg",
+        "<BACK LEFT VIEW>": "samples/left_backward_pinhole/1757390140680739.jpg",
+        "<BACK RIGHT VIEW>": "samples/right_backward_pinhole/1757390140707284.jpg",
+        "<BACK VIEW>": "samples/rear_pinhole/1757390140721928.jpg"
+      },
+      "answer": "<SPEED PATH PLAN>KEEP, STRAIGHT</SPEED PATH PLAN>",
+      "dynamic_objects": []
+    }
+  ]
+}

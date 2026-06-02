@@ -1,0 +1,126 @@
+{
+  "token": "6f87d0fdc9f46039c7db5b3e6e1e1343",
+  "sample_token": "35e9835e4df4d9790676ee9aa42cdfdb",
+  "timestamp": 1757390172692261,
+  "ego_status": {
+    "position": "120.617014,31.426906",
+    "speed": "1.3"
+  },
+  "navi_command": "turn right",
+  "qa_pairs": [
+    {
+      "qa_index": 1,
+      "question": "<FRONT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n Do you see any vulnerable road users within 20 meters ahead of you, such as cyclists, motorcyclists, or pedestrians?",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390172692261.jpg",
+        "<FRONT LEFT VIEW>": "samples/left_forward_pinhole/1757390172704956.jpg",
+        "<FRONT RIGHT VIEW>": "samples/right_forward_pinhole/1757390172664984.jpg"
+      },
+      "answer": "Yes, I see Object 322 (pedestrian) 9 meters away moving at 0.1 m/s.",
+      "dynamic_objects": [
+        {
+          "id": 322,
+          "type": "pedestrian",
+          "position": "120.617083,31.426957",
+          "speed": "0.1"
+        }
+      ]
+    },
+    {
+      "qa_index": 2,
+      "question": "<FRONT VIEW>:\n<image>\n You are driving, I will now provide you with the location and velocity information of dynamic objects in the front view image. Please predict their future driving behaviors, which can be divided into SPEED decisions and PATH decisions. SPEED includes KEEP, ACCELERATE, DECELERATE, and STOP, while PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, and LEFT_TURN. I will now provide you with the position and velocity information of the dynamic objects: Object 1: car, 17 meters ahead, 4 meters to the left, speed of 0.0 m/s. Object 2: car, 6 meters ahead, 9 meters to the left, speed of 0.0 m/s. Object 3: car, 5 meters ahead, 6 meters to the right, speed of 0.0 m/s. Object 4: car, 18 meters ahead, 5 meters to the right, speed of 0.0 m/s. Object 5: car, 20 meters ahead, 10 meters to the right, speed of 0.0 m/s. Object 6: truck, 15 meters ahead, 27 meters to the right, speed of 0.2 m/s. Object 7: car, 21 meters ahead, 19 meters to the right, speed of 0.0 m/s. Object 8: pedestrian, 3 meters ahead, 8 meters to the left, speed of 0.1 m/s. Please predict the future driving behaviors of these objects based on the front view image. For example, a correct answer format is like '<DYNAMIC OBJECTS>Object 1: KEEP, STRAIGHT Object 2: STOP, STRAIGHT </DYNAMIC OBJECTS>'.",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390172692261.jpg"
+      },
+      "answer": "<DYNAMIC OBJECTS>Object 1: STOP, STRAIGHT Object 2: STOP, STRAIGHT Object 3: STOP, STRAIGHT Object 4: STOP, STRAIGHT Object 5: STOP, STRAIGHT Object 6: STOP, STRAIGHT Object 7: STOP, STRAIGHT Object 8: STOP, STRAIGHT</DYNAMIC OBJECTS>",
+      "dynamic_objects": [
+        {
+          "id": 273,
+          "type": "car",
+          "position": "120.617199,31.426871",
+          "speed": "0.0"
+        },
+        {
+          "id": 275,
+          "type": "car",
+          "position": "120.617112,31.426950",
+          "speed": "0.0"
+        },
+        {
+          "id": 277,
+          "type": "car",
+          "position": "120.617036,31.426835",
+          "speed": "0.0"
+        },
+        {
+          "id": 284,
+          "type": "car",
+          "position": "120.617165,31.426794",
+          "speed": "0.0"
+        },
+        {
+          "id": 285,
+          "type": "car",
+          "position": "120.617148,31.426742",
+          "speed": "0.0"
+        },
+        {
+          "id": 302,
+          "type": "truck",
+          "position": "120.617029,31.426630",
+          "speed": "0.2"
+        },
+        {
+          "id": 321,
+          "type": "car",
+          "position": "120.617121,31.426663",
+          "speed": "0.0"
+        },
+        {
+          "id": 322,
+          "type": "pedestrian",
+          "position": "120.617083,31.426957",
+          "speed": "0.1"
+        }
+      ]
+    },
+    {
+      "qa_index": 3,
+      "question": "<FRONT VIEW>:\n<image>\n You are driving, your current speed is 1.3 m/s, and the navigation command is 'turn right', your driving decision for the next three seconds is to maintain the current speed and turn right. Based on the provided image of the driving environment, explain the most likely reason for this decision in one or two concise sentence.",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390172692261.jpg"
+      },
+      "answer": "The decision to maintain the current speed and turn right is likely due to the clear road ahead and the lack of immediate obstacles, allowing for a safe and smooth turn."
+    },
+    {
+      "qa_index": 4,
+      "question": "Given the provided forward-facing image <FRONT VIEW>:\n<image>\n from a car's perspective, identify if there is a traffic light that affects the car's behavior. Respond with 'Red', 'Green', 'Yellow', or 'None'.",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390172692261.jpg"
+      },
+      "answer": "None"
+    },
+    {
+      "qa_index": 5,
+      "question": "<FRONT VIEW>:\n<image>\n Suppose you are driving, and I'm providing you with the image captured by the car's front camera, generate a description of the driving scene which includes the key factors for driving planning, including the positions and movements of vehicles and pedestrians; prevailing weather conditions; time of day, distinguishing between daylight and nighttime; road conditions, indicating smooth surfaces or the presence of obstacles; and the status of traffic lights which influence your decision making, specifying whether they are red or green. The description should be concise, providing an accurate understanding of the driving environment to facilitate informed decision-making.",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390172692261.jpg"
+      },
+      "answer": "The image shows a parking area with several vehicles parked and a few moving vehicles. The sky is overcast, suggesting cloudy weather, but there is no indication of rain or adverse conditions. The time of day appears to be during daylight hours, as the area is well-lit.\n\nKey factors for driving planning:\n- **Vehicles**: Several cars are parked in the area, and a few are moving. The vehicles are at a safe distance from each other, and there are no pedestrians visible.\n- **Road Conditions**: The road surface appears to be smooth, with clear lane markings. There are no visible obstacles or hazards.\n- **Traffic Lights**: There are no traffic lights visible in the image, so traffic light status is not applicable.\n- **Weather**: The weather is overcast, but there is no indication of rain or adverse conditions.\n- **Time of Day**: The time of day appears to be during daylight hours, as the area is well-lit.\n\nGiven the current scene, the driver should proceed with caution, maintaining a safe distance from other vehicles and being prepared for any sudden movements. The overcast sky suggests potential changes in weather, so it's advisable to be prepared for any conditions that may arise."
+    },
+    {
+      "qa_index": 6,
+      "question": "<FRONT VIEW>:\n<image>\n<FRONT LEFT VIEW>:\n<image>\n<FRONT RIGHT VIEW>:\n<image>\n<BACK LEFT VIEW>:\n<image>\n<BACK RIGHT VIEW>:\n<image>\n<BACK VIEW>:\n<image>\n Your current speed is 1.3 m/s, the navigation command is 'turn right', based on the understanding of the driving scene and the navigation information, what is your plan for the next three seconds? Please answer your SPEED plan and your PATH plan. SPEED includes KEEP, ACCELERATE and DECELERATE, and STOP, PATH includes STRAIGHT, RIGHT_CHANGE, LEFT_CHANGE, RIGHT_TURN, LEFT_TURN. For example, a correct answer format is like '<SPEED PATH PLAN>KEEP, LEFT_CHANGE</SPEED PATH PLAN>'.",
+      "images": {
+        "<FRONT VIEW>": "samples/front_pinhole_wide/1757390172692261.jpg",
+        "<FRONT LEFT VIEW>": "samples/left_forward_pinhole/1757390172704956.jpg",
+        "<FRONT RIGHT VIEW>": "samples/right_forward_pinhole/1757390172664984.jpg",
+        "<BACK LEFT VIEW>": "samples/left_backward_pinhole/1757390172680743.jpg",
+        "<BACK RIGHT VIEW>": "samples/right_backward_pinhole/1757390172707278.jpg",
+        "<BACK VIEW>": "samples/rear_pinhole/1757390172668977.jpg"
+      },
+      "answer": "<SPEED PATH PLAN>KEEP, RIGHT_TURN</SPEED PATH PLAN>",
+      "dynamic_objects": []
+    }
+  ]
+}
